@@ -1,0 +1,26 @@
+{
+  "name": "pokebattle",
+  "version": "0.1.0",
+  "description": "PokeBattle deterministic battle core",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "test:browser-bundle": "node scripts/browser-smoke.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@pkmn/sim": "0.11.2"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "private": true
+}
